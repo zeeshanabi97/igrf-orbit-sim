@@ -1,0 +1,3 @@
+# Core simulation — standard library only, no packages required.
+# Install matplotlib only if you want the --plot option.
+matplotlib>=3.5   # optional — only needed for --plot
